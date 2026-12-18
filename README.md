@@ -146,6 +146,7 @@ A soldier looks into a blizzard. The first draft showed the creature too soon. I
 | [WHITEOUT prompt library](WHITEOUT.md) | Copy the templates or open the actual prompts for the film, including the eye reveal and ending. |
 | [C++ vs. Three.js vs. Blender](BENCHMARK.md) | Review time, estimated API cost and what was already built for the Windows test. |
 | [Setup and troubleshooting](docs/SETUP.md) | Install dependencies, check GPU access and update an older copy. |
+| [MCP server & skill](docs/MCP.md) | Drive the render loop from Claude Code, Codex and other MCP hosts. |
 
 The download includes both example scenes, source code and prompts. The production files for WHITEOUT stay separate. Any paid video generation happens in your chosen video tool.
 
